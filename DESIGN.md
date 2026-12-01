@@ -2,6 +2,8 @@
 
 ## 1. Project Overview
 
+
+A hospital emergency room system that prioritizes patients based on medical severity.
 ## 2. Problem Statement
 
 ## 3. Functional Requirements
